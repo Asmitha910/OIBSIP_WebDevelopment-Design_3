@@ -1,0 +1,1095 @@
+/* ==========================================
+   GOOGLE FONT & RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+
+    --bg:#08131f;
+    --card:#111f2e;
+    --card2:#172739;
+    --primary:#22c55e;
+    --primary-dark:#16a34a;
+    --text:#ffffff;
+    --text-light:#9fb3c8;
+    --border:#203347;
+
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+.dashboard{
+
+    max-width:1450px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    gap:30px;
+
+}
+
+/* ==========================================
+   LEFT & RIGHT
+========================================== */
+
+.left,
+.right{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:5px;
+
+}
+
+.logo-icon{
+
+    width:78px;
+
+    height:78px;
+
+    border-radius:22px;
+
+    background:var(--card);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+.logo-icon i{
+
+    font-size:34px;
+
+    color:var(--primary);
+
+}
+
+.logo h1{
+
+    font-size:32px;
+
+    font-weight:700;
+
+}
+
+.logo p{
+
+    color:var(--text-light);
+
+    margin-top:6px;
+
+}
+
+/* ==========================================
+   COMMON CARD
+========================================== */
+
+.card,
+.top-card,
+.status-card,
+.progress-card{
+
+    background:var(--card);
+
+    border-radius:24px;
+
+    padding:28px;
+
+    border:1px solid var(--border);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+.card h2,
+.top-card h2,
+.status-card h2,
+.progress-card h3{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:24px;
+
+    font-size:22px;
+
+}
+
+.card h2 i{
+
+    color:var(--primary);
+
+}
+/*=========================================
+   CONVERSION SETTINGS
+=========================================*/
+
+label{
+    display:block;
+    margin:18px 0 10px;
+    font-size:15px;
+    font-weight:500;
+    color:var(--text-light);
+}
+
+/*=========================================
+   INPUT BOX
+=========================================*/
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box input{
+    width:100%;
+    height:60px;
+    padding:0 60px 0 20px;
+    background:var(--card2);
+    border:2px solid transparent;
+    border-radius:16px;
+    color:var(--text);
+    font-size:17px;
+    outline:none;
+    transition:.35s;
+}
+
+.input-box input::placeholder{
+    color:#6d859b;
+}
+
+.input-box input:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 18px rgba(34,197,94,.25);
+}
+
+.input-box i{
+    position:absolute;
+    right:22px;
+    top:50%;
+    transform:translateY(-50%);
+    color:var(--primary);
+    font-size:20px;
+}
+
+/*=========================================
+   SELECT
+=========================================*/
+
+select{
+    width:100%;
+    height:60px;
+    padding:0 18px;
+    background:var(--card2);
+    color:white;
+    border:2px solid transparent;
+    border-radius:16px;
+    outline:none;
+    font-size:16px;
+    cursor:pointer;
+    transition:.35s;
+    margin-bottom:25px;
+}
+
+select:focus{
+    border-color:var(--primary);
+}
+
+/*=========================================
+   BUTTON
+=========================================*/
+
+button{
+    width:100%;
+    height:60px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(34,197,94,.35);
+}
+
+button:active{
+    transform:scale(.98);
+}
+
+/*=========================================
+   FORMULA
+=========================================*/
+
+.formula{
+    margin-top:5px;
+}
+
+.formula-box{
+    background:var(--card2);
+    border-left:4px solid var(--primary);
+    padding:18px;
+    border-radius:14px;
+    margin-bottom:14px;
+    color:#d8e4ef;
+    font-size:15px;
+    transition:.3s;
+}
+
+.formula-box:hover{
+    background:#203347;
+    transform:translateX(6px);
+}
+/*=========================================
+    TOP RESULT CARD
+=========================================*/
+
+.top-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.top-card p{
+
+    color:var(--text-light);
+
+    margin-top:8px;
+
+    font-size:15px;
+
+}
+
+.badge{
+
+    background:#22c55e;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    box-shadow:0 10px 25px rgba(34,197,94,.35);
+
+}
+
+/*=========================================
+      RESULT GRID
+=========================================*/
+
+.result-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:22px;
+
+    margin-top:25px;
+
+}
+
+/*=========================================
+      RESULT CARD
+=========================================*/
+
+.result-card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:22px;
+
+    padding:28px;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.30);
+
+}
+
+.result-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:170px;
+
+    height:170px;
+
+    background:rgba(255,255,255,.03);
+
+    border-radius:50%;
+
+    top:-80px;
+
+    right:-70px;
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#22c55e;
+
+    box-shadow:0 18px 35px rgba(34,197,94,.20);
+
+}
+
+/*=========================================
+      ICONS
+=========================================*/
+
+.card-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:0 auto 20px;
+
+    font-size:30px;
+
+}
+
+.green{
+
+    background:rgba(34,197,94,.15);
+
+    color:#22c55e;
+
+}
+
+.orange{
+
+    background:rgba(249,115,22,.15);
+
+    color:#fb923c;
+
+}
+
+.blue{
+
+    background:rgba(59,130,246,.15);
+
+    color:#60a5fa;
+
+}
+
+/*=========================================
+      CARD TEXT
+=========================================*/
+
+.result-card h4{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+    font-weight:500;
+
+    margin-bottom:12px;
+
+}
+
+.result-card h1{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:white;
+
+    word-break:break-word;
+
+}
+
+/*=========================================
+     CARD ANIMATION
+=========================================*/
+
+.result-card:hover .card-icon{
+
+    transform:rotate(10deg) scale(1.08);
+
+    transition:.35s;
+
+}
+
+.result-card:hover h1{
+
+    color:#22c55e;
+
+    transition:.35s;
+
+}
+/*=========================================
+      STATUS CARD
+=========================================*/
+
+.status-card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    text-align:center;
+
+    margin-top:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.30);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.status-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:rgba(34,197,94,.05);
+
+    border-radius:50%;
+
+    top:-130px;
+
+    right:-120px;
+
+}
+
+#emoji{
+
+    width:110px;
+
+    height:110px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    background:rgba(34,197,94,.12);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:55px;
+
+    animation:floatEmoji 3s ease-in-out infinite;
+
+}
+
+.status-card h2{
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+    color:white;
+
+}
+
+.status-card p{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+    line-height:28px;
+
+}
+
+/*=========================================
+      PROGRESS CARD
+=========================================*/
+
+.progress-card{
+
+    margin-top:25px;
+
+}
+
+.progress-card h3{
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+}
+
+/*=========================================
+      PROGRESS BAR
+=========================================*/
+
+.progress{
+
+    width:100%;
+
+    height:18px;
+
+    background:#1f3348;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.progress-fill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    90deg,
+    #22c55e,
+    #34d399,
+    #06b6d4);
+
+    transition:width .8s ease;
+
+    position:relative;
+
+}
+
+.progress-fill::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+
+    top:0;
+
+    width:25px;
+
+    height:100%;
+
+    background:rgba(255,255,255,.35);
+
+    filter:blur(5px);
+
+}
+
+/*=========================================
+      EXTRA INFO BOX
+=========================================*/
+
+.info-box{
+
+    margin-top:22px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+.info-card{
+
+    background:var(--card2);
+
+    padding:18px;
+
+    border-radius:16px;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-5px);
+
+    background:#22384e;
+
+}
+
+.info-card h4{
+
+    color:#22c55e;
+
+    margin-bottom:8px;
+
+}
+
+.info-card p{
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+}
+
+/*=========================================
+      FLOAT ANIMATION
+=========================================*/
+
+@keyframes floatEmoji{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+/*=========================================
+    PAGE ANIMATIONS
+=========================================*/
+
+.dashboard{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+    CARD HOVER
+=========================================*/
+
+.card,
+.top-card,
+.status-card,
+.progress-card,
+.result-card{
+
+    transition:.35s ease;
+
+}
+
+.card:hover,
+.top-card:hover,
+.status-card:hover,
+.progress-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.35);
+
+}
+
+/*=========================================
+    CUSTOM SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#08131f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#22c55e;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#16a34a;
+
+}
+
+/*=========================================
+    INPUT ANIMATION
+=========================================*/
+
+input,
+select{
+
+    transition:.35s;
+
+}
+
+input:hover,
+select:hover{
+
+    background:#203347;
+
+}
+
+/*=========================================
+    BUTTON EFFECT
+=========================================*/
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+button::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+    background:rgba(255,255,255,.12);
+
+    transition:.5s;
+
+}
+
+button:hover::before{
+
+    width:100%;
+
+}
+
+/*=========================================
+    ICON ANIMATION
+=========================================*/
+
+.logo-icon{
+
+    transition:.4s;
+
+}
+
+.logo:hover .logo-icon{
+
+    transform:rotate(-10deg) scale(1.08);
+
+}
+
+.card-icon{
+
+    transition:.35s;
+
+}
+
+.result-card:hover .card-icon{
+
+    transform:rotate(12deg) scale(1.1);
+
+}
+
+/*=========================================
+    RESPONSIVE
+=========================================*/
+
+@media(max-width:1200px){
+
+.dashboard{
+
+grid-template-columns:1fr;
+
+}
+
+.result-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+padding:20px;
+
+}
+
+.logo{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.logo h1{
+
+font-size:28px;
+
+}
+
+.logo p{
+
+font-size:14px;
+
+}
+
+.result-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.card,
+.top-card,
+.status-card,
+.progress-card{
+
+padding:22px;
+
+}
+
+.top-card{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+.badge{
+
+align-self:flex-start;
+
+}
+
+.result-card h1{
+
+font-size:28px;
+
+}
+
+#emoji{
+
+width:90px;
+
+height:90px;
+
+font-size:45px;
+
+}
+
+.status-card h2{
+
+font-size:24px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+body{
+
+padding:15px;
+
+}
+
+.logo-icon{
+
+width:65px;
+
+height:65px;
+
+}
+
+.logo-icon i{
+
+font-size:28px;
+
+}
+
+.logo h1{
+
+font-size:24px;
+
+}
+
+button{
+
+height:55px;
+
+font-size:15px;
+
+}
+
+input,
+select{
+
+height:55px;
+
+font-size:15px;
+
+}
+
+}
+
+/*=========================================
+    SELECTION
+=========================================*/
+
+::selection{
+
+background:#22c55e;
+
+color:white;
+
+}
+
+/*=========================================
+    END
+=========================================*/
